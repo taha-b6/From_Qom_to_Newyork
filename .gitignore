@@ -1,0 +1,41 @@
+# ======================
+# Build (CMake future)
+# ======================
+build/
+cmake-build-*/
+
+# ======================
+# Compiled files
+# ======================
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# ======================
+# IDE files
+# ======================
+
+# VS Code
+.vscode/
+
+# CLion / JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+
+# ======================
+# OS generated files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Temporary files
+# ======================
+*.log
+*~
